@@ -1,0 +1,1209 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.saida.app_tancheng"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="32" />
+10
+11    <supports-screens
+11-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:5:5-10:39
+12        android:anyDensity="true"
+12-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:6:9-34
+13        android:largeScreens="true"
+13-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:7:9-36
+14        android:normalScreens="true"
+14-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:8:9-37
+15        android:resizeable="true"
+15-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:9:9-34
+16        android:smallScreens="true" />
+16-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:10:9-36
+17
+18    <!-- Barcode(二维码)  begin -->
+19    <uses-permission android:name="android.permission.CAMERA" />
+19-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:13:5-65
+19-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:13:22-62
+20    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+20-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:14:5-81
+20-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:14:22-78
+21
+22    <uses-feature android:name="android.hardware.camera" />
+22-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:16:5-60
+22-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:16:19-57
+23    <uses-feature android:name="android.hardware.camera.autofocus" />
+23-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:17:5-70
+23-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:17:19-67
+24
+25    <uses-permission android:name="android.permission.VIBRATE" />
+25-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:19:5-66
+25-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:19:22-63
+26    <uses-permission android:name="android.permission.FLASHLIGHT" />
+26-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:20:5-69
+26-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:20:22-66
+27
+28    <!-- 适配android 13 图片选择权限 -->
+29    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+29-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:17:5-76
+29-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:17:22-73
+30    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+30-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:18:5-75
+30-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:18:22-72
+31    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+31-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:19:5-90
+31-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:19:22-87
+32    <uses-permission android:name="android.permission.INTERNET" />
+32-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:20:5-67
+32-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:20:22-64
+33    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+33-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:21:5-79
+33-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:21:22-76
+34    <!--
+35    <uses-permission
+36        android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT" />
+37    -->
+38    <!-- 华为修改角标需要设置权限 -->
+39    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" /> <!-- vivo 修改角标需要设置权限 -->
+39-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:27:5-91
+39-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:27:22-88
+40    <uses-permission android:name="com.vivo.notification.permission.BADGE_ICON" />
+40-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:29:5-83
+40-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:29:22-80
+41
+42    <queries>
+42-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:31:5-40:15
+43        <intent>
+43-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:32:9-34:18
+44            <action android:name="android.intent.action.MAIN" />
+44-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:52:17-68
+44-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:52:25-66
+45        </intent>
+46        <intent>
+46-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:35:9-39:18
+47            <action android:name="android.intent.action.VIEW" />
+47-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:17-68
+47-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:25-66
+48
+49            <category android:name="android.intent.category.DEFAULT" />
+49-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:17-75
+49-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:27-73
+50        </intent>
+51        <intent>
+51-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:16:9-18:18
+52            <action android:name="com.hihonor.push.action.BIND_PUSH_SERVICE" />
+52-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:17:13-80
+52-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:17:21-77
+53        </intent>
+54        <intent>
+54-->[com.huawei.hms:device:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/a360378b165300ce7361500980210d82/transformed/jetified-device-6.6.0.300/AndroidManifest.xml:15:9-17:18
+55            <action android:name="com.huawei.hms.core.aidlservice" />
+55-->[com.huawei.hms:device:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/a360378b165300ce7361500980210d82/transformed/jetified-device-6.6.0.300/AndroidManifest.xml:16:13-70
+55-->[com.huawei.hms:device:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/a360378b165300ce7361500980210d82/transformed/jetified-device-6.6.0.300/AndroidManifest.xml:16:21-67
+56        </intent>
+57        <intent>
+57-->[com.huawei.hms:device:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/a360378b165300ce7361500980210d82/transformed/jetified-device-6.6.0.300/AndroidManifest.xml:18:9-20:18
+58            <action android:name="com.huawei.hms.core" />
+58-->[com.huawei.hms:device:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/a360378b165300ce7361500980210d82/transformed/jetified-device-6.6.0.300/AndroidManifest.xml:19:13-58
+58-->[com.huawei.hms:device:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/a360378b165300ce7361500980210d82/transformed/jetified-device-6.6.0.300/AndroidManifest.xml:19:21-55
+59        </intent>
+60    </queries>
+61
+62    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+63    <uses-permission android:name="com.asus.msa.SupplementaryDID.ACCESS" />
+63-->[oaid_sdk_1.0.25.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/22ae7737be6d4cd99d853607d49a05cf/transformed/jetified-oaid_sdk_1.0.25/AndroidManifest.xml:13:5-76
+63-->[oaid_sdk_1.0.25.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/22ae7737be6d4cd99d853607d49a05cf/transformed/jetified-oaid_sdk_1.0.25/AndroidManifest.xml:13:22-73
+64    <uses-permission android:name="freemme.permission.msa" /> <!-- ********OPPO 推送 start******** -->
+64-->[oaid_sdk_1.0.25.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/22ae7737be6d4cd99d853607d49a05cf/transformed/jetified-oaid_sdk_1.0.25/AndroidManifest.xml:15:5-62
+64-->[oaid_sdk_1.0.25.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/22ae7737be6d4cd99d853607d49a05cf/transformed/jetified-oaid_sdk_1.0.25/AndroidManifest.xml:15:22-59
+65    <uses-permission android:name="com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE" />
+65-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:5-86
+65-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:22-83
+66    <uses-permission android:name="com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE" /> <!-- ********OPPO 推送 end******** -->
+66-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:5-85
+66-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:22-82
+67    <!-- ********华为推送权限设置******** -->
+68    <!-- 与 com.huawei.hms:push 使用相同的 protectionLevel=signature，避免合并冲突 -->
+69    <permission
+69-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:5-19:51
+70        android:name="com.saida.app_tancheng.permission.PROCESS_PUSH_MSG"
+70-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:17:9-68
+71        android:protectionLevel="signature" />
+71-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:9-44
+72
+73    <uses-permission android:name="com.saida.app_tancheng.permission.PROCESS_PUSH_MSG" /> <!-- ********小米推送权限设置******** -->
+73-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:22:5-84
+73-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:22:22-81
+74    <permission
+74-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:5-27:47
+75        android:name="com.saida.app_tancheng.permission.MIPUSH_RECEIVE"
+75-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:9-66
+76        android:protectionLevel="signature" />
+76-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:9-44
+77
+78    <uses-permission android:name="com.saida.app_tancheng.permission.MIPUSH_RECEIVE" /> <!-- ********魅族推送权限设置******** -->
+78-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:5-82
+78-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:22-79
+79    <!-- 兼容flyme5.0以下版本，魅族内部集成pushSDK必填，不然无法收到消息 -->
+80    <uses-permission android:name="com.meizu.flyme.push.permission.RECEIVE" />
+80-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:33:5-79
+80-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:33:22-76
+81
+82    <permission
+82-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:5-37:47
+83        android:name="com.saida.app_tancheng.push.permission.MESSAGE"
+83-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:9-64
+84        android:protectionLevel="signature" />
+84-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:9-44
+85
+86    <uses-permission android:name="com.saida.app_tancheng.push.permission.MESSAGE" /> <!-- 兼容flyme3.0配置权限 -->
+86-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:5-80
+86-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:22-77
+87    <uses-permission android:name="com.meizu.c2dm.permission.RECEIVE" />
+87-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:42:5-73
+87-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:42:22-70
+88
+89    <permission
+89-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:44:5-46:47
+90        android:name="com.saida.app_tancheng.permission.C2D_MESSAGE"
+90-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:45:9-63
+91        android:protectionLevel="signature" />
+91-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:46:9-44
+92
+93    <uses-permission android:name="com.saida.app_tancheng.permission.C2D_MESSAGE" />
+93-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:48:5-79
+93-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:48:22-76
+94    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" /> <!-- version 4.1.0 -->
+94-->[com.tencent.imsdk:imsdk-plus:7.0.3754] /Users/taoguohong/.gradle/caches/8.14.3/transforms/4ab53b48e11ed1be949792aca83b651d/transformed/jetified-imsdk-plus-7.0.3754/AndroidManifest.xml:13:5-76
+94-->[com.tencent.imsdk:imsdk-plus:7.0.3754] /Users/taoguohong/.gradle/caches/8.14.3/transforms/4ab53b48e11ed1be949792aca83b651d/transformed/jetified-imsdk-plus-7.0.3754/AndroidManifest.xml:13:22-73
+95    <uses-permission android:name="com.meizu.flyme.permission.PUSH" /> <!-- PUSH_PROVIDER and PUSH_WRITE_PROVIDER are both provider registered permissions for the notification switch. -->
+95-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:9:5-71
+95-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:9:22-68
+96    <!-- The SDK's notification bar switch, EMUI 9.x becomes write to the local sp, sharing the file through the provider to the push-rom, which reads the sp file to get the status of the notification bar switch. -->
+97    <permission
+97-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:14:5-16:47
+98        android:name="com.saida.app_tancheng.permission.PUSH_PROVIDER"
+98-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:15:9-65
+99        android:protectionLevel="signature" />
+99-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:16:9-44
+100    <permission
+100-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:17:5-19:47
+101        android:name="com.saida.app_tancheng.permission.PUSH_WRITE_PROVIDER"
+101-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:18:9-71
+102        android:protectionLevel="signature" />
+102-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:19:9-44
+103
+104    <uses-permission android:name="com.saida.app_tancheng.permission.PUSH_PROVIDER" />
+104-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:22:5-81
+104-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:22:22-78
+105
+106    <permission
+106-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:9:5-11:55
+107        android:name="com.saida.app_tancheng.hihonor.permission.PROCESS_PUSH_MSG"
+107-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:10:9-76
+108        android:protectionLevel="signatureOrSystem" />
+108-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:11:9-52
+109
+110    <uses-permission android:name="com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO" /> <!-- Barcode(二维码)  end -->
+110-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:13:5-95
+110-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:13:22-92
+111    <application
+111-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:23:5-88:19
+112        android:name="io.dcloud.application.DCloudApplication"
+112-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:24:9-63
+113        android:allowBackup="false"
+113-->[com.tencent.imsdk:imsdk-plus:7.0.3754] /Users/taoguohong/.gradle/caches/8.14.3/transforms/4ab53b48e11ed1be949792aca83b651d/transformed/jetified-imsdk-plus-7.0.3754/AndroidManifest.xml:16:9-36
+114        android:allowClearUserData="true"
+114-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:25:9-42
+115        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+115-->[androidx.core:core:1.6.0] /Users/taoguohong/.gradle/caches/8.14.3/transforms/8a7da197438f015a70d3a57d6e9e3992/transformed/core-1.6.0/AndroidManifest.xml:24:18-86
+116        android:debuggable="true"
+117        android:enableOnBackInvokedCallback="false"
+117-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:174:9-52
+118        android:extractNativeLibs="true"
+119        android:icon="@drawable/icon"
+119-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:26:9-38
+120        android:label="@string/app_name"
+120-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:27:9-41
+121        android:largeHeap="true"
+121-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:28:9-33
+122        android:supportsRtl="true"
+122-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:29:9-35
+123        android:testOnly="true"
+124        android:usesCleartextTraffic="true" >
+124-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:176:9-44
+125
+126        <!-- 应用入口 -->
+127        <activity
+127-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:32:9-55:20
+128            android:name="io.dcloud.PandoraEntry"
+128-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:33:13-50
+129            android:configChanges="orientation|keyboardHidden|screenSize|mcc|mnc|fontScale"
+129-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:35:13-92
+130            android:exported="true"
+130-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:37:13-36
+131            android:hardwareAccelerated="true"
+131-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:36:13-47
+132            android:theme="@style/TranslucentTheme"
+132-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:34:13-52
+133            android:windowSoftInputMode="adjustResize" >
+133-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:38:13-55
+134            <intent-filter>
+134-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:39:13-45:29
+135                <data android:scheme="hbuilder" />
+135-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:40:17-50
+135-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:40:23-48
+136
+137                <action android:name="android.intent.action.VIEW" />
+137-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:17-68
+137-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:25-66
+138
+139                <category android:name="android.intent.category.DEFAULT" />
+139-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:17-75
+139-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:27-73
+140                <category android:name="android.intent.category.BROWSABLE" />
+140-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:44:17-77
+140-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:44:27-75
+141            </intent-filter>
+142            <intent-filter>
+142-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:46:13-50:29
+143                <data android:mimeType="image/*" />
+143-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:40:17-50
+143-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:47:23-49
+144
+145                <action android:name="android.intent.action.SEND" />
+145-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:48:17-68
+145-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:48:25-66
+146
+147                <category android:name="android.intent.category.DEFAULT" />
+147-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:17-75
+147-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:27-73
+148            </intent-filter>
+149            <intent-filter>
+149-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:51:13-54:29
+150                <action android:name="android.intent.action.MAIN" />
+150-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:52:17-68
+150-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:52:25-66
+151
+152                <category android:name="android.intent.category.LAUNCHER" />
+152-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:53:17-76
+152-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:53:27-74
+153            </intent-filter>
+154        </activity>
+155
+156        <meta-data
+156-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:56:9-57:35
+157            android:name="dcloud_uninview_background"
+157-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:56:20-61
+158            android:value="true" />
+158-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:57:13-33
+159
+160        <activity
+160-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:59:9-84:20
+161            android:name="io.dcloud.PandoraEntryActivity"
+161-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:60:13-58
+162            android:configChanges="orientation|keyboardHidden|screenSize|mcc|mnc|fontScale|keyboard|smallestScreenSize|screenLayout|screenSize|uiMode"
+162-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:62:13-151
+163            android:exported="true"
+163-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:67:13-36
+164            android:hardwareAccelerated="true"
+164-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:63:13-47
+165            android:launchMode="singleTask"
+165-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:61:13-44
+166            android:permission="com.miui.securitycenter.permission.AppPermissionsEditor"
+166-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:64:13-89
+167            android:screenOrientation="user"
+167-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:65:13-45
+168            android:theme="@style/DCloudTheme"
+168-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:66:13-47
+169            android:windowSoftInputMode="adjustResize" >
+169-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:68:13-55
+170            <intent-filter>
+170-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:70:13-83:29
+171                <category android:name="android.intent.category.DEFAULT" />
+171-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:17-75
+171-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:27-73
+172                <category android:name="android.intent.category.BROWSABLE" />
+172-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:44:17-77
+172-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:44:27-75
+173
+174                <action android:name="android.intent.action.VIEW" />
+174-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:17-68
+174-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:25-66
+175
+176                <data android:scheme=" " />
+176-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:40:17-50
+176-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:40:23-48
+177            </intent-filter>
+178        </activity>
+179
+180        <meta-data
+180-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:85:9-87:64
+181            android:name="dcloud_appkey"
+181-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:86:13-41
+182            android:value="7e635b70bca71f41cf514982aea0c9d8" />
+182-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:87:13-61
+183        <!--
+184        <activity
+185            android:name="io.dcloud.imagepick.CustomGalleryActivity"
+186            android:noHistory="true"
+187            android:exported="false"/>
+188        -->
+189        <activity
+189-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:185:9-191:56
+190            android:name="io.dcloud.feature.nativeObj.photoview.PhotoActivity"
+190-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:186:13-79
+191            android:configChanges="orientation|keyboardHidden"
+191-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:187:13-63
+192            android:exported="false"
+192-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:188:13-37
+193            android:noHistory="false"
+193-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:189:13-38
+194            android:screenOrientation="behind"
+194-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:190:13-47
+195            android:theme="@style/DCloudTheme.Light" />
+195-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:191:13-53
+196        <activity
+196-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:192:9-201:58
+197            android:name="io.dcloud.WebAppActivity"
+197-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:193:13-52
+198            android:configChanges="orientation|keyboard|keyboardHidden|smallestScreenSize|screenLayout|screenSize|mcc|mnc|fontScale|navigation"
+198-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:194:13-144
+199            android:hardwareAccelerated="true"
+199-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:195:13-47
+200            android:icon="@drawable/dcloud_recent"
+200-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:196:13-51
+201            android:label="@string/stream_my"
+201-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:197:13-46
+202            android:launchMode="singleTask"
+202-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:198:13-44
+203            android:screenOrientation="portrait"
+203-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:199:13-49
+204            android:theme="@style/DCloudTheme"
+204-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:200:13-47
+205            android:windowSoftInputMode="adjustResize" />
+205-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:201:13-55
+206        <activity
+206-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:202:9-206:75
+207            android:name="io.dcloud.ProcessMediator"
+207-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:203:13-53
+208            android:excludeFromRecents="true"
+208-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:204:13-46
+209            android:exported="false"
+209-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:205:13-37
+210            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+210-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:206:13-72
+211        <activity
+211-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:207:9-213:20
+212            android:name="io.dcloud.WebviewActivity"
+212-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:208:13-53
+213            android:exported="false"
+213-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:209:13-37
+214            android:screenOrientation="portrait"
+214-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:210:13-49
+215            android:theme="@style/AppCompat.ThemeNoTitleBar"
+215-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:211:13-61
+216            android:windowSoftInputMode="adjustPan" >
+216-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:212:13-52
+217        </activity> <!-- gallery******start -->
+218        <activity
+218-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:216:9-221:63
+219            android:name="com.dmcbig.mediapicker.PickerActivity"
+219-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:217:13-65
+220            android:configChanges="orientation|screenSize"
+220-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:218:13-59
+221            android:exported="false"
+221-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:219:13-37
+222            android:theme="@style/DeviceDefault.Light"
+222-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:220:13-55
+223            android:windowSoftInputMode="stateAlwaysHidden" />
+223-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:221:13-60
+224        <activity
+224-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:222:9-227:63
+225            android:name="com.dmcbig.mediapicker.PreviewActivity"
+225-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:223:13-66
+226            android:configChanges="orientation|screenSize"
+226-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:224:13-59
+227            android:exported="false"
+227-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:225:13-37
+228            android:theme="@style/DeviceDefault.Light"
+228-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:226:13-55
+229            android:windowSoftInputMode="stateAlwaysHidden" /> <!-- gallery******end -->
+229-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:227:13-60
+230        <provider
+230-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:230:9-238:20
+231            android:name="io.dcloud.common.util.DCloud_FileProvider"
+231-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:231:13-69
+232            android:authorities="com.saida.app_tancheng.dc.fileprovider"
+232-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:232:13-67
+233            android:exported="false"
+233-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:233:13-37
+234            android:grantUriPermissions="true" >
+234-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:234:13-47
+235            <meta-data
+235-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:235:13-237:64
+236                android:name="android.support.FILE_PROVIDER_PATHS"
+236-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:236:17-67
+237                android:resource="@xml/dcloud_file_provider" />
+237-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:237:17-61
+238        </provider>
+239        <!--
+240            <meta-data
+241            android:name="DCLOUD_STREAMAPP_CHANNEL"
+242            android:value="io.dcloud.%APPID%|%APPID%|" />
+243        -->
+244        <meta-data
+244-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:245:9-247:35
+245            android:name="android.max_aspect"
+245-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:246:13-46
+246            android:value="2.4" />
+246-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:247:13-32
+247
+248        <activity
+248-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:249:9-254:63
+249            android:name="io.dcloud.feature.gallery.imageedit.IMGEditActivity"
+249-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:250:13-79
+250            android:configChanges="orientation|keyboardHidden|screenSize"
+250-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:251:13-74
+251            android:exported="false"
+251-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:252:13-37
+252            android:theme="@style/ImageEditTheme"
+252-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:253:13-50
+253            android:windowSoftInputMode="stateAlwaysHidden" /> <!-- 广告相关配置开始 -->
+253-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:254:13-60
+254        <activity
+254-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:257:9-262:55
+255            android:name="io.dcloud.sdk.activity.WebViewActivity"
+255-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:258:13-66
+256            android:exported="false"
+256-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:259:13-37
+257            android:screenOrientation="portrait"
+257-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:260:13-49
+258            android:theme="@style/ThemeNoTitleBar"
+258-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:261:13-51
+259            android:windowSoftInputMode="adjustPan" />
+259-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:262:13-52
+260
+261        <service
+261-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:264:9-267:72
+262            android:name="io.dcloud.sdk.base.service.DownloadService"
+262-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:265:13-70
+263            android:exported="false"
+263-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:266:13-37
+264            android:permission="android.permission.BIND_JOB_SERVICE" />
+264-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:267:13-69
+265
+266        <provider
+266-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:269:9-277:20
+267            android:name="io.dcloud.sdk.base.service.provider.DCloudAdFileProvider"
+267-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:270:13-84
+268            android:authorities="com.saida.app_tancheng.dc.fileprovider"
+268-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:271:13-67
+269            android:exported="false"
+269-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:272:13-37
+270            android:grantUriPermissions="true" >
+270-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:273:13-47
+271            <meta-data
+271-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:235:13-237:64
+272                android:name="android.support.FILE_PROVIDER_PATHS"
+272-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:236:17-67
+273                android:resource="@xml/dcloud_gg_file_provider" />
+273-->[lib.5plus.base-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2abb1a9e7779d3e00e1c63244c06f223/transformed/jetified-lib.5plus.base-release/AndroidManifest.xml:237:17-61
+274        </provider>
+275
+276        <receiver
+276-->[uniapp-v8-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/83fd2a45b80fe6819258a6c351e9c7a7/transformed/jetified-uniapp-v8-release/AndroidManifest.xml:28:9-32:20
+277            android:name="com.taobao.weex.WXGlobalEventReceiver"
+277-->[uniapp-v8-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/83fd2a45b80fe6819258a6c351e9c7a7/transformed/jetified-uniapp-v8-release/AndroidManifest.xml:29:13-65
+278            android:enabled="true"
+278-->[uniapp-v8-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/83fd2a45b80fe6819258a6c351e9c7a7/transformed/jetified-uniapp-v8-release/AndroidManifest.xml:30:13-35
+279            android:exported="false" >
+279-->[uniapp-v8-release.aar] /Users/taoguohong/.gradle/caches/8.14.3/transforms/83fd2a45b80fe6819258a6c351e9c7a7/transformed/jetified-uniapp-v8-release/AndroidManifest.xml:31:13-37
+280        </receiver>
+281
+282        <activity
+282-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:51:9-71:20
+283            android:name="com.tencent.qcloud.tim.tuiofflinepush.OpenActivity"
+283-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:52:13-78
+284            android:exported="true"
+284-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:53:13-36
+285            android:launchMode="singleTask"
+285-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:54:13-44
+286            android:screenOrientation="portrait"
+286-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:55:13-49
+287            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+287-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:56:13-72
+288            android:windowSoftInputMode="adjustResize|stateHidden" >
+288-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:57:13-67
+289
+290            <!-- 离线推送打开应用内页面 -->
+291            <intent-filter>
+291-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:60:13-70:29
+292                <action android:name="android.intent.action.VIEW" />
+292-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:17-68
+292-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:41:25-66
+293
+294                <category android:name="android.intent.category.DEFAULT" />
+294-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:17-75
+294-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:27-73
+295                <category android:name="android.intent.category.BROWSABLE" />
+295-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:44:17-77
+295-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:44:27-75
+296
+297                <data
+297-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:40:17-50
+298                    android:host="com.tencent.qcloud.uniapp"
+299                    android:path="/detail"
+300                    android:scheme="pushscheme" />
+300-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:40:23-48
+301            </intent-filter>
+302        </activity> <!-- ********小米推送service和receiver设置start******** -->
+303        <service
+303-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:74:9-77:46
+304            android:name="com.xiaomi.push.service.XMPushService"
+304-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:75:13-65
+305            android:enabled="true"
+305-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:76:13-35
+306            android:process=":pushservice" />
+306-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:77:13-43
+307        <service
+307-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:78:9-83:46
+308            android:name="com.xiaomi.push.service.XMJobService"
+308-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:79:13-64
+309            android:enabled="true"
+309-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:80:13-35
+310            android:exported="false"
+310-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:81:13-37
+311            android:permission="android.permission.BIND_JOB_SERVICE"
+311-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:82:13-69
+312            android:process=":pushservice" /> <!-- 注：此service必须在3.0.1版本以后（包括3.0.1版本）加入 -->
+312-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:83:13-43
+313        <service
+313-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:86:9-89:39
+314            android:name="com.xiaomi.mipush.sdk.PushMessageHandler"
+314-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:87:13-68
+315            android:enabled="true"
+315-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:88:13-35
+316            android:exported="true" />
+316-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:89:13-36
+317        <service
+317-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:90:9-92:38
+318            android:name="com.xiaomi.mipush.sdk.MessageHandleService"
+318-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:91:13-70
+319            android:enabled="true" /> <!-- 注：此service必须在2.2.5版本以后（包括2.2.5版本）加入 -->
+319-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:92:13-35
+320        <receiver
+320-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:95:9-103:20
+321            android:name="com.xiaomi.push.service.receivers.NetworkStatusReceiver"
+321-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:96:13-83
+322            android:exported="true" >
+322-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:97:13-36
+323            <intent-filter>
+323-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:98:13-102:29
+324                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+324-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:99:17-79
+324-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:99:25-76
+325
+326                <category android:name="android.intent.category.DEFAULT" />
+326-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:17-75
+326-->/Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/app/src/main/AndroidManifest.xml:43:27-73
+327            </intent-filter>
+328        </receiver>
+329        <receiver
+329-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:104:9-111:20
+330            android:name="com.xiaomi.push.service.receivers.PingReceiver"
+330-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:105:13-74
+331            android:exported="false"
+331-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:106:13-37
+332            android:process=":pushservice" >
+332-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:107:13-43
+333            <intent-filter>
+333-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:108:13-110:29
+334                <action android:name="com.xiaomi.push.PING_TIMER" />
+334-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:109:17-69
+334-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:109:25-66
+335            </intent-filter>
+336        </receiver> <!-- 自实现小米推送的接收广播 -->
+337        <receiver
+337-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:114:9-126:20
+338            android:name="com.tencent.qcloud.tim.tuiofflinepush.OEMPush.XiaomiMsgReceiver"
+338-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:115:13-91
+339            android:exported="true" >
+339-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:116:13-36
+340            <intent-filter>
+340-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:117:13-119:29
+341                <action android:name="com.xiaomi.mipush.RECEIVE_MESSAGE" />
+341-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:118:17-76
+341-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:118:25-73
+342            </intent-filter>
+343            <intent-filter>
+343-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:120:13-122:29
+344                <action android:name="com.xiaomi.mipush.MESSAGE_ARRIVED" />
+344-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:121:17-76
+344-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:121:25-73
+345            </intent-filter>
+346            <intent-filter>
+346-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:123:13-125:29
+347                <action android:name="com.xiaomi.mipush.ERROR" />
+347-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:124:17-66
+347-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:124:25-63
+348            </intent-filter>
+349        </receiver> <!-- ********小米推送service和receiver设置end******** -->
+350        <!-- ********华为推送设置start******** -->
+351        <service
+351-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:131:9-137:19
+352            android:name="com.tencent.qcloud.tim.tuiofflinepush.OEMPush.HUAWEIHmsMessageService"
+352-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:132:13-97
+353            android:exported="false" >
+353-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:133:13-37
+354            <intent-filter>
+354-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:134:13-136:29
+355                <action android:name="com.huawei.push.action.MESSAGING_EVENT" />
+355-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:135:17-81
+355-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:135:25-78
+356            </intent-filter>
+357        </service> <!-- ********华为推送设置end******** -->
+358        <!-- ********魅族推送设置start******** -->
+359        <receiver
+359-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:143:9-160:20
+360            android:name="com.tencent.qcloud.tim.tuiofflinepush.OEMPush.MEIZUPushReceiver"
+360-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:144:13-91
+361            android:exported="true" >
+361-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:145:13-36
+362            <intent-filter>
+362-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:146:13-159:29
+363
+364                <!-- 接收push消息 -->
+365                <action android:name="com.meizu.flyme.push.intent.MESSAGE" />
+365-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:149:17-78
+365-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:149:25-75
+366                <!-- 接收register消息 -->
+367                <action android:name="com.meizu.flyme.push.intent.REGISTER.FEEDBACK" />
+367-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:151:17-88
+367-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:151:25-85
+368                <!-- 接收unregister消息 -->
+369                <action android:name="com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK" />
+369-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:153:17-90
+369-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:153:25-87
+370                <!-- 兼容低版本Flyme3推送服务配置 -->
+371                <action android:name="com.meizu.c2dm.intent.REGISTRATION" />
+371-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:155:17-77
+371-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:155:25-74
+372                <action android:name="com.meizu.c2dm.intent.RECEIVE" />
+372-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:156:17-72
+372-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:156:25-69
+373
+374                <category android:name="com.saida.app_tancheng" />
+374-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:158:17-61
+374-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:158:27-58
+375            </intent-filter>
+376        </receiver> <!-- ********魅族推送设置end******** -->
+377        <!-- ********vivo推送设置start******** -->
+378        <service
+378-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:165:9-167:39
+379            android:name="com.vivo.push.sdk.service.CommandClientService"
+379-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:166:13-74
+380            android:exported="true"
+380-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:167:13-36
+381            android:permission="com.push.permission.UPSTAGESERVICE" />
+381-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:13:13-68
+382
+383        <activity
+383-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:169:9-173:75
+384            android:name="com.vivo.push.sdk.LinkProxyClientActivity"
+384-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:170:13-69
+385            android:exported="false"
+385-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:171:13-37
+386            android:screenOrientation="portrait"
+386-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:172:13-49
+387            android:theme="@android:style/Theme.Translucent.NoTitleBar" /> <!-- push应用定义消息receiver声明 -->
+387-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:173:13-72
+388        <receiver
+388-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:176:9-184:20
+389            android:name="com.tencent.qcloud.tim.tuiofflinepush.OEMPush.VIVOPushMessageReceiverImpl"
+389-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:177:13-101
+390            android:exported="true" >
+390-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:178:13-36
+391            <intent-filter>
+391-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:179:13-183:29
+392
+393                <!-- 接收push消息 -->
+394                <action android:name="com.vivo.pushclient.action.RECEIVE" />
+394-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:182:17-77
+394-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:182:25-74
+395            </intent-filter>
+396        </receiver> <!-- ********vivo推送设置end******** -->
+397        <!-- ********海外google云消息传递start******** -->
+398        <service
+398-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:190:9-196:19
+399            android:name="com.tencent.qcloud.tim.tuiofflinepush.oempush.GoogleFCMMsgService"
+399-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:191:13-93
+400            android:exported="false" >
+400-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:192:13-37
+401            <intent-filter>
+401-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:193:13-195:29
+402                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+402-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:194:17-78
+402-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:194:25-75
+403            </intent-filter>
+404        </service> <!-- ********海外google云消息传递end******** -->
+405        <!-- ********OPPO 推送 start******** -->
+406        <service
+406-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:201:9-209:19
+407            android:name="com.heytap.msp.push.service.CompatibleDataMessageCallbackService"
+407-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:202:13-92
+408            android:exported="true"
+408-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:203:13-36
+409            android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE" >
+409-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:204:13-77
+410            <intent-filter>
+410-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:206:13-208:29
+411                <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE" />
+411-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:207:17-85
+411-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:207:25-82
+412            </intent-filter>
+413        </service> <!-- 兼容Q以下版本 -->
+414        <service
+414-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:212:9-221:19
+415            android:name="com.heytap.msp.push.service.DataMessageCallbackService"
+415-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:213:13-82
+416            android:exported="true"
+416-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:214:13-36
+417            android:permission="com.heytap.mcs.permission.SEND_PUSH_MESSAGE" >
+417-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:215:13-77
+418            <intent-filter>
+418-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:217:13-220:29
+419                <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE" />
+419-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:218:17-84
+419-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:218:25-81
+420                <action android:name="com.heytap.msp.push.RECEIVE_MCS_MESSAGE" />
+420-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:219:17-82
+420-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:219:25-79
+421            </intent-filter>
+422        </service> <!-- 兼容Q版本 -->
+423        <!-- ********OPPO 推送 end******** -->
+424        <!-- ********荣耀推送设置start******** -->
+425        <service
+425-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:227:9-233:19
+426            android:name="com.tencent.qcloud.tim.tuiofflinepush.oempush.MyHonorMessageService"
+426-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:228:13-95
+427            android:exported="false" >
+427-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:229:13-37
+428            <intent-filter>
+428-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:230:13-232:29
+429                <action android:name="com.hihonor.push.action.MESSAGING_EVENT" />
+429-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:231:17-82
+429-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:231:25-79
+430            </intent-filter>
+431        </service> <!-- 小米所需 -->
+432        <!-- 如果应用targetSdkVersion >= 31，且接入的Android客户端SDK版本为4.9.1及以上，需配置 -->
+433        <activity
+433-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:18:9-24:20
+434            android:name="com.xiaomi.mipush.sdk.NotificationClickedActivity"
+434-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:19:13-77
+435            android:enabled="true"
+435-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:20:13-35
+436            android:exported="true"
+436-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:21:13-36
+437            android:launchMode="singleInstance"
+437-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:22:13-48
+438            android:theme="@android:style/Theme.Translucent.NoTitleBar" >
+438-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:23:13-72
+439        </activity>
+440
+441        <receiver
+441-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:56:9-68:20
+442            android:name="com.tencent.android.mipush.XMPushMessageReceiver"
+442-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:57:13-76
+443            android:exported="true" >
+443-->[com.tencent.tpns:xiaomi:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/10ad043b0ac17bda30f838cd78ca6233/transformed/jetified-xiaomi-1.3.7.2-release/AndroidManifest.xml:58:13-36
+444            <intent-filter>
+444-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:117:13-119:29
+445                <action android:name="com.xiaomi.mipush.RECEIVE_MESSAGE" />
+445-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:118:17-76
+445-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:118:25-73
+446            </intent-filter>
+447            <intent-filter>
+447-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:120:13-122:29
+448                <action android:name="com.xiaomi.mipush.MESSAGE_ARRIVED" />
+448-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:121:17-76
+448-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:121:25-73
+449            </intent-filter>
+450            <intent-filter>
+450-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:123:13-125:29
+451                <action android:name="com.xiaomi.mipush.ERROR" />
+451-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:124:17-66
+451-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:124:25-63
+452            </intent-filter>
+453        </receiver> <!-- 注：魅族push 需要的 begin -->
+454        <service
+454-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:34:9-36:39
+455            android:name="com.meizu.cloud.pushsdk.NotificationService"
+455-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:35:13-71
+456            android:exported="true" /> <!-- version 4.1.0 -->
+456-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:36:13-36
+457        <receiver
+457-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:39:9-46:20
+458            android:name="com.meizu.cloud.pushsdk.MzPushSystemReceiver"
+458-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:40:13-72
+459            android:exported="false"
+459-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:41:13-37
+460            android:permission="com.meizu.flyme.permission.PUSH" >
+460-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:42:13-65
+461            <intent-filter>
+461-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:43:13-45:29
+462                <action android:name="com.meizu.flyme.push.intent.PUSH_SYSTEM" />
+462-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:44:17-82
+462-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:44:25-79
+463            </intent-filter>
+464        </receiver> <!-- version 3.9.0 -->
+465        <!--
+466        <receiver android:name="com.meizu.cloud.pushsdk.SystemReceiver"
+467            android:exported="true"
+468            >
+469            <intent-filter>
+470                <action android:name="com.meizu.cloud.pushservice.action.PUSH_SERVICE_START" />
+471                <category android:name="android.intent.category.DEFAULT" />
+472            </intent-filter>
+473        </receiver>
+474        -->
+475        <!-- 默认的自定义广播接收器，用于自定义处理魅族push消息广播，receiver的name为自定义的广播接收类 start -->
+476        <!-- 注：如果你想自定义处理魅族push消息广播, 那么这个receiver换成你的自定义广播(要按魅族push要求继承MzPushMessageReceiver) -->
+477        <receiver
+477-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:64:9-80:20
+478            android:name="com.tencent.android.mzpush.MZPushMessageReceiver"
+478-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:65:13-76
+479            android:exported="true" >
+479-->[com.tencent.tpns:meizu:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/86c9df125bbe96991ffd1bb70aa11081/transformed/jetified-meizu-1.3.3.3-release/AndroidManifest.xml:66:13-36
+480            <intent-filter>
+480-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:146:13-159:29
+481
+482                <!-- 接收push消息 -->
+483                <action android:name="com.meizu.flyme.push.intent.MESSAGE" />
+483-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:149:17-78
+483-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:149:25-75
+484                <!-- 接收register消息 -->
+485                <action android:name="com.meizu.flyme.push.intent.REGISTER.FEEDBACK" />
+485-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:151:17-88
+485-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:151:25-85
+486                <!-- 接收unregister消息 -->
+487                <action android:name="com.meizu.flyme.push.intent.UNREGISTER.FEEDBACK" />
+487-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:153:17-90
+487-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:153:25-87
+488                <action android:name="com.meizu.c2dm.intent.REGISTRATION" />
+488-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:155:17-77
+488-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:155:25-74
+489                <action android:name="com.meizu.c2dm.intent.RECEIVE" />
+489-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:156:17-72
+489-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:156:25-69
+490                <!-- 你的应用包名 -->
+491                <category android:name="com.saida.app_tancheng" />
+491-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:158:17-61
+491-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:158:27-58
+492            </intent-filter>
+493        </receiver> <!-- push应用定义消息receiver声明 -->
+494        <receiver
+494-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:22:9-30:20
+495            android:name="com.tencent.android.vivopush.VivoPushMessageReceiver"
+495-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:23:13-80
+496            android:exported="false" >
+496-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:24:13-37
+497            <intent-filter>
+497-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:179:13-183:29
+498
+499                <!-- 接收push消息 -->
+500                <action android:name="com.vivo.pushclient.action.RECEIVE" />
+500-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:182:17-77
+500-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:182:25-74
+501            </intent-filter>
+502        </receiver> <!-- version 3.0.0.3 -->
+503        <!-- 该字段大于等于480，则表示支持点击消息直接打开应用activity，优化启动慢问题。 -->
+504        <meta-data
+504-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:34:9-36:35
+505            android:name="sdk_version_vivo"
+505-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:35:13-44
+506            android:value="483" />
+506-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:36:13-32
+507        <meta-data
+507-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:37:9-39:295
+508            android:name="local_iv"
+508-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:38:13-36
+509            android:value="MzMsMzQsMzUsMzYsMzcsMzgsMzksNDAsNDEsMzIsMzgsMzcsMzYsMzUsMzQsMzMsI0AzNCwzMiwzMywzNywzMywzNCwzMiwzMywzMywzMywzNCw0MSwzNSwzNSwzMiwzMiwjQDMzLDM0LDM1LDM2LDM3LDM4LDM5LDQwLDQxLDMyLDM4LDM3LDMzLDM1LDM0LDMzLCNAMzQsMzIsMzMsMzcsMzMsMzQsMzIsMzMsMzMsMzMsMzQsNDEsMzUsMzIsMzIsMzI" /> <!-- version 3.0.0.3 end -->
+509-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:39:13-292
+510        <meta-data
+510-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:43:9-45:46
+511            android:name="com.vivo.push.api_key"
+511-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:44:13-49
+512            android:value="你的VIVO推送api_key" />
+512-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:45:13-43
+513        <meta-data
+513-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:46:9-48:45
+514            android:name="com.vivo.push.app_id"
+514-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:47:13-48
+515            android:value="你的VIVO推送app_id" /> <!-- 接入HMS SDK 3.0.0需要注册该Service，此Service类需要开发者自己定义，继承于com.huawei.hms.push.HmsMessageService类并实现其中的方法 -->
+515-->[com.tencent.tpns:vivo:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/26241bf707fae31ffb80de528a662dcf/transformed/jetified-vivo-1.3.3.3-release/AndroidManifest.xml:48:13-42
+516        <service
+516-->[com.tencent.tpns:huawei:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/41bdbf2ed0aa5056cb57ac7b0a2187d2/transformed/jetified-huawei-1.3.7.2-release/AndroidManifest.xml:12:9-18:19
+517            android:name="com.huawei.android.hms.tpns.HWHmsMessageService"
+517-->[com.tencent.tpns:huawei:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/41bdbf2ed0aa5056cb57ac7b0a2187d2/transformed/jetified-huawei-1.3.7.2-release/AndroidManifest.xml:13:13-75
+518            android:exported="false" >
+518-->[com.tencent.tpns:huawei:1.3.7.2-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/41bdbf2ed0aa5056cb57ac7b0a2187d2/transformed/jetified-huawei-1.3.7.2-release/AndroidManifest.xml:14:13-37
+519            <intent-filter>
+519-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:134:13-136:29
+520                <action android:name="com.huawei.push.action.MESSAGING_EVENT" />
+520-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:135:17-81
+520-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:135:25-78
+521            </intent-filter>
+522        </service>
+523
+524        <receiver
+524-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:25:9-37:20
+525            android:name="com.huawei.hms.support.api.push.PushMsgReceiver"
+525-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:26:13-75
+526            android:directBootAware="true"
+526-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:27:13-43
+527            android:exported="true"
+527-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:28:13-36
+528            android:permission="com.saida.app_tancheng.permission.PROCESS_PUSH_MSG" >
+528-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:29:13-78
+529            <intent-filter>
+529-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:30:13-36:29
+530
+531                <!-- Mandatory, be used to receive notification bar message click event. -->
+532                <action android:name="com.huawei.intent.action.PUSH_DELAY_NOTIFY" />
+532-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:33:17-85
+532-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:33:25-82
+533                <!-- Optional, compatible with old huawei phones. -->
+534                <action android:name="com.huawei.intent.action.PUSH" />
+534-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:35:17-72
+534-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:35:25-69
+535            </intent-filter>
+536        </receiver>
+537        <receiver
+537-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:38:9-50:20
+538            android:name="com.huawei.hms.support.api.push.PushReceiver"
+538-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:39:13-72
+539            android:directBootAware="true"
+539-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:40:13-43
+540            android:exported="true"
+540-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:41:13-36
+541            android:permission="com.saida.app_tancheng.permission.PROCESS_PUSH_MSG" >
+541-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:42:13-78
+542            <intent-filter>
+542-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:43:13-49:29
+543
+544                <!-- Mandatory, be used to receive tokens. -->
+545                <action android:name="com.huawei.android.push.intent.REGISTRATION" />
+545-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:46:17-86
+545-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:46:25-83
+546                <!-- Mandatory, be used to receive messages. -->
+547                <action android:name="com.huawei.android.push.intent.RECEIVE" />
+547-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:48:17-81
+547-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:48:25-78
+548            </intent-filter>
+549        </receiver> <!-- Definition of receiving service for notification bar and pass-through message of non-huawei mobile phone. -->
+550        <service
+550-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:53:9-63:19
+551            android:name="com.huawei.hms.support.api.push.service.HmsMsgService"
+551-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:54:13-81
+552            android:directBootAware="true"
+552-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:55:13-43
+553            android:enabled="true"
+553-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:56:13-35
+554            android:exported="true"
+554-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:57:13-36
+555            android:process=":pushservice" >
+555-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:58:13-43
+556            <intent-filter>
+556-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:59:13-62:29
+557                <action android:name="com.huawei.push.msg.NOTIFY_MSG" />
+557-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:60:17-73
+557-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:60:25-70
+558                <action android:name="com.huawei.push.msg.PASSBY_MSG" />
+558-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:61:17-73
+558-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:61:25-70
+559            </intent-filter>
+560        </service>
+561
+562        <provider
+562-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:65:9-70:89
+563            android:name="com.huawei.hms.support.api.push.PushProvider"
+563-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:66:13-72
+564            android:authorities="com.saida.app_tancheng.huawei.push.provider"
+564-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:67:13-72
+565            android:exported="true"
+565-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:68:13-36
+566            android:readPermission="com.saida.app_tancheng.permission.PUSH_PROVIDER"
+566-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:69:13-79
+567            android:writePermission="com.saida.app_tancheng.permission.PUSH_WRITE_PROVIDER" />
+567-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:70:13-86
+568
+569        <meta-data
+569-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:72:9-74:46
+570            android:name="com.huawei.hms.client.service.name:push"
+570-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:73:13-67
+571            android:value="push:6.7.0.300" />
+571-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:74:13-43
+572        <meta-data
+572-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:75:9-77:33
+573            android:name="com.huawei.hms.min_api_level:push:push"
+573-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:76:13-66
+574            android:value="1" />
+574-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:77:13-30
+575
+576        <activity
+576-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:79:9-81:40
+577            android:name="com.huawei.hms.support.api.push.TransActivity"
+577-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:80:13-73
+578            android:exported="false" />
+578-->[com.huawei.hms:push:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/896dad020bd91a9c19fb9aa735a95306/transformed/jetified-push-6.7.0.300/AndroidManifest.xml:81:13-37
+579
+580        <receiver
+580-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:22:9-30:20
+581            android:name="com.hihonor.push.sdk.PushReceiver"
+581-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:23:13-61
+582            android:exported="true"
+582-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:24:13-36
+583            android:permission="com.saida.app_tancheng.hihonor.permission.PROCESS_PUSH_MSG" >
+583-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:25:13-86
+584            <intent-filter>
+584-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:26:13-29:29
+585                <action android:name="com.hihonor.push.action.REGISTRATION" />
+585-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:27:17-79
+585-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:27:25-76
+586                <action android:name="com.hihonor.push.action.RECEIVE" />
+586-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:28:17-74
+586-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:28:25-71
+587            </intent-filter>
+588        </receiver> <!-- 自定义荣耀推送回调 service -->
+589        <service
+589-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:33:9-39:19
+590            android:name="com.tencent.android.tpush.honor.HonorMessageService"
+590-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:34:13-79
+591            android:exported="false" >
+591-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:35:13-37
+592            <intent-filter>
+592-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:230:13-232:29
+593                <action android:name="com.hihonor.push.action.MESSAGING_EVENT" />
+593-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:231:17-82
+593-->[:tuiofflinepush] /Users/taoguohong/Desktop/Android-SDK@4.87.82540_20251128/UniPlugin-Hello-AS/tuiofflinepush/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:231:25-79
+594            </intent-filter>
+595        </service>
+596
+597        <provider
+597-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:41:9-45:39
+598            android:name="com.hihonor.push.sdk.init.AutoInitProvider"
+598-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:42:13-70
+599            android:authorities="com.saida.app_tancheng.hihonor.autoinitprovider"
+599-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:43:13-76
+600            android:exported="false"
+600-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:44:13-37
+601            android:initOrder="500" />
+601-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:45:13-36
+602
+603        <meta-data
+603-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:47:9-49:41
+604            android:name="com.hihonor.push.sdk_version"
+604-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:48:13-56
+605            android:value="6.0.3.102" /> <!-- 荣耀推送 appId -->
+605-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:49:13-38
+606        <meta-data
+606-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:52:9-54:46
+607            android:name="com.hihonor.push.app_id"
+607-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:53:13-51
+608            android:value="你的HONOR推送app_id" />
+608-->[com.tencent.tpns:honor:1.3.3.3-release] /Users/taoguohong/.gradle/caches/8.14.3/transforms/abe9a3ab5a46fa0f0fab7543f246ac7d/transformed/jetified-honor-1.3.3.3-release/AndroidManifest.xml:54:13-43
+609
+610        <provider
+610-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:10:9-14:39
+611            android:name="com.huawei.hms.aaid.InitProvider"
+611-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:11:13-60
+612            android:authorities="com.saida.app_tancheng.aaidinitprovider"
+612-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:12:13-68
+613            android:exported="false"
+613-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:13:13-37
+614            android:initOrder="500" />
+614-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:14:13-36
+615
+616        <meta-data
+616-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:16:9-18:52
+617            android:name="com.huawei.hms.client.service.name:opendevice"
+617-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:17:13-73
+618            android:value="opendevice:6.7.0.300" />
+618-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:18:13-49
+619        <meta-data
+619-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:19:9-21:33
+620            android:name="com.huawei.hms.min_api_level:opendevice:push"
+620-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:20:13-72
+621            android:value="1" /> <!-- 为后续统计第三方app集成了哪些Kit，因此需要Kit在自己的AndroidManifest.xml文件中定义业务标签元数据 -->
+621-->[com.huawei.hms:opendevice:6.7.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/93d9525c1c3ba1d39ef31df8920fe24a/transformed/jetified-opendevice-6.7.0.300/AndroidManifest.xml:21:13-30
+622        <meta-data
+622-->[com.huawei.hms:base:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/e438c3aad6cc837bf16d6d3dc30e29a8/transformed/jetified-base-6.6.0.300/AndroidManifest.xml:15:9-17:46
+623            android:name="com.huawei.hms.client.service.name:base"
+623-->[com.huawei.hms:base:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/e438c3aad6cc837bf16d6d3dc30e29a8/transformed/jetified-base-6.6.0.300/AndroidManifest.xml:16:13-67
+624            android:value="base:6.6.0.300" /> <!-- SDK依赖的HMSCore的最低api level元数据 -->
+624-->[com.huawei.hms:base:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/e438c3aad6cc837bf16d6d3dc30e29a8/transformed/jetified-base-6.6.0.300/AndroidManifest.xml:17:13-43
+625        <meta-data
+625-->[com.huawei.hms:base:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/e438c3aad6cc837bf16d6d3dc30e29a8/transformed/jetified-base-6.6.0.300/AndroidManifest.xml:20:9-22:33
+626            android:name="com.huawei.hms.min_api_level:base:hmscore"
+626-->[com.huawei.hms:base:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/e438c3aad6cc837bf16d6d3dc30e29a8/transformed/jetified-base-6.6.0.300/AndroidManifest.xml:21:13-69
+627            android:value="1" /> <!-- 用于判断是否集成了本lib -->
+627-->[com.huawei.hms:base:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/e438c3aad6cc837bf16d6d3dc30e29a8/transformed/jetified-base-6.6.0.300/AndroidManifest.xml:22:13-30
+628        <meta-data
+628-->[com.huawei.hms:availableupdate:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/c4198bda3ed6b0babc2f399f23506fd5/transformed/jetified-availableupdate-6.6.0.300/AndroidManifest.xml:17:9-19:35
+629            android:name="availableLoaded"
+629-->[com.huawei.hms:availableupdate:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/c4198bda3ed6b0babc2f399f23506fd5/transformed/jetified-availableupdate-6.6.0.300/AndroidManifest.xml:18:13-43
+630            android:value="yes" />
+630-->[com.huawei.hms:availableupdate:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/c4198bda3ed6b0babc2f399f23506fd5/transformed/jetified-availableupdate-6.6.0.300/AndroidManifest.xml:19:13-32
+631
+632        <activity
+632-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:10:9-21:20
+633            android:name="com.huawei.hms.activity.BridgeActivity"
+633-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:11:13-66
+634            android:configChanges="orientation|locale|layoutDirection|fontScale|screenSize|smallestScreenSize|screenLayout|uiMode"
+634-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:12:13-131
+635            android:excludeFromRecents="true"
+635-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:13:13-46
+636            android:exported="false"
+636-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:14:13-37
+637            android:hardwareAccelerated="true"
+637-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:15:13-47
+638            android:screenOrientation="behind"
+638-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:16:13-47
+639            android:theme="@style/Base_Translucent" >
+639-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:17:13-52
+640            <meta-data
+640-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:18:13-20:77
+641                android:name="hwc-theme"
+641-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:19:17-41
+642                android:value="androidhwext:style/Theme.Emui.Translucent" />
+642-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:20:17-74
+643        </activity>
+644        <activity
+644-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:22:9-26:20
+645            android:name="com.huawei.hms.activity.EnableServiceActivity"
+645-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:23:13-73
+646            android:configChanges="orientation|keyboardHidden|screenSize|smallestScreenSize|screenLayout"
+646-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:24:13-106
+647            android:exported="false" >
+647-->[com.huawei.hms:ui:6.6.0.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/2d3c62c3aac4b5df7c9fe538b6fd65a9/transformed/jetified-ui-6.6.0.300/AndroidManifest.xml:25:13-37
+648        </activity>
+649
+650        <provider
+650-->[com.huawei.agconnect:agconnect-core:1.6.5.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/6211b22fb6e2481af26b996d4dd76e2c/transformed/jetified-agconnect-core-1.6.5.300/AndroidManifest.xml:11:9-14:40
+651            android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider"
+651-->[com.huawei.agconnect:agconnect-core:1.6.5.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/6211b22fb6e2481af26b996d4dd76e2c/transformed/jetified-agconnect-core-1.6.5.300/AndroidManifest.xml:12:13-90
+652            android:authorities="com.saida.app_tancheng.AGCInitializeProvider"
+652-->[com.huawei.agconnect:agconnect-core:1.6.5.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/6211b22fb6e2481af26b996d4dd76e2c/transformed/jetified-agconnect-core-1.6.5.300/AndroidManifest.xml:13:13-73
+653            android:exported="false" />
+653-->[com.huawei.agconnect:agconnect-core:1.6.5.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/6211b22fb6e2481af26b996d4dd76e2c/transformed/jetified-agconnect-core-1.6.5.300/AndroidManifest.xml:14:13-37
+654
+655        <service
+655-->[com.huawei.agconnect:agconnect-core:1.6.5.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/6211b22fb6e2481af26b996d4dd76e2c/transformed/jetified-agconnect-core-1.6.5.300/AndroidManifest.xml:16:9-18:40
+656            android:name="com.huawei.agconnect.core.ServiceDiscovery"
+656-->[com.huawei.agconnect:agconnect-core:1.6.5.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/6211b22fb6e2481af26b996d4dd76e2c/transformed/jetified-agconnect-core-1.6.5.300/AndroidManifest.xml:17:13-70
+657            android:exported="false" />
+657-->[com.huawei.agconnect:agconnect-core:1.6.5.300] /Users/taoguohong/.gradle/caches/8.14.3/transforms/6211b22fb6e2481af26b996d4dd76e2c/transformed/jetified-agconnect-core-1.6.5.300/AndroidManifest.xml:18:13-37
+658    </application>
+659
+660</manifest>

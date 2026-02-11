@@ -1,0 +1,35 @@
+{
+    "version" : "1",
+    "prompt" : "template",
+    "title" : "用户协议和隐私政策",
+    "message" : "　　请您务必审慎阅读、充分理解“用户协议”和“隐私政策”各条款，包括但不限于：为了更好的向您提供服务，我们需要收集您的设备标识、操作日志等信息用于分析、优化应用性能。<br/>　　您可阅读<a href=\"https://demo-mkt-szxc-h5.sdzhicun.cn/helpAndFeedBack?mdAddress=file/用户协议.md&title=《服务协议》&appName=七彩高峰头&isHiddenAppBar=true\">《用户协议》</a>和<a href=\"https://demo-mkt-szxc-h5.sdzhicun.cn/helpAndFeedBack?mdAddress=file/%E9%9A%90%E7%A7%81%E5%8D%8F%E8%AE%AE.md&title=%E3%80%8A%E9%9A%90%E7%A7%81%E6%9D%A1%E6%AC%BE%E3%80%8B&appName=%E4%B8%83%E5%BD%A9%E9%AB%98%E5%B3%B0%E5%A4%B4&isHiddenAppBar=true\">《隐私政策》</a>了解详细信息。如果您同意，请点击下面按钮开始接受我们的服务。",
+    "buttonAccept" : "同意并接受",
+    "buttonRefuse" : "暂不同意",
+    "hrefLoader" : "default",
+    "backToExit" : "false",
+    "second" : {
+        "title" : "确认提示",
+        "message" : "　　进入应用前，您需先同意<a href=\"https://demo-mkt-szxc-h5.sdzhicun.cn/helpAndFeedBack?mdAddress=file/用户协议.md&title=《服务协议》&appName=七彩高峰头&isHiddenAppBar=true\">《用户协议》</a>和<a href=\"https://demo-mkt-szxc-h5.sdzhicun.cn/helpAndFeedBack?mdAddress=file/%E9%9A%90%E7%A7%81%E5%8D%8F%E8%AE%AE.md&title=%E3%80%8A%E9%9A%90%E7%A7%81%E6%9D%A1%E6%AC%BE%E3%80%8B&appName=%E4%B8%83%E5%BD%A9%E9%AB%98%E5%B3%B0%E5%A4%B4&isHiddenAppBar=true\">《隐私政策》</a>，否则将退出应用。",
+        "buttonAccept" : "同意并继续",
+        "buttonRefuse" : "退出应用"
+    },
+    "disagreeMode" : {
+        "support" : false,
+        "loadNativePlugins" : false,
+        "visitorEntry" : false,
+        "showAlways" : false
+    },
+    "styles" : {
+        "backgroundColor" : "#ffffff",
+        "borderRadius" : "5px",
+        "title" : {
+            "color" : "#333333"
+        },
+        "buttonAccept" : {
+            "color" : "#1664fc"
+        },
+        "buttonRefuse" : {
+            "color" : "#fa3246"
+        }
+    }
+}
